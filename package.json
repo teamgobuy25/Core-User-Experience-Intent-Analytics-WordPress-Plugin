@@ -1,0 +1,19 @@
+{
+  "name": "tusk",
+  "version": "1.0.0",
+  "description": "test",
+  "license": "ISC",
+  "author": "",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+   "workspaces": [
+    "apps/*",
+    "packages/*"
+  ],
+  "dependencies": {
+    "elephant-terminal-app": "^1.0.0"
+  }
+}
